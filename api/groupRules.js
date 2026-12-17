@@ -14,6 +14,7 @@ const groupRules = [
     { keywords: ['短裤', '五分裤'], groupName: '短裤', avatarUrl: 'https://y.zdmimg.com/202401/02/6593d000cfcf34733.jpg_d320.jpg' },
     { keywords: ['叶酸'], groupName: '备孕叶酸', avatarUrl: 'https://y.zdmimg.com/202511/10/6910e81a639bb1521.jpg_a320.jpg' },
     { keywords: ['相框', '相册', '电子相', '数码相框', '云相框'], groupName: '电子相册', avatarUrl: 'https://y.zdmimg.com/202512/10/6938b78d946e1561.jpg_d320.jpg' },
+    { keywords: ['电热毯'], groupName: '电热毯', avatarUrl: 'https://y.zdmimg.com/202612/15/6b20edf07a6043036.jpg' },
     
     // ========== 银行/金融类 ==========
     { keywords: ['平安', '好车主'], groupName: '平安', avatarUrl: 'https://qny.smzdm.com/201712/19/5a38dae5447e65207.jpg' },
