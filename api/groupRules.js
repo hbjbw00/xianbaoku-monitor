@@ -126,6 +126,7 @@ const groupRules = [
     { keywords: ['alo', '爱洛'], groupName: '爱洛', avatarUrl: 'https://a.zdmimg.com/202508/29/68b18544bddd12907.jpg_a320.jpg' },
     { keywords: ['乐高'], groupName: '乐高', avatarUrl: 'https://y.zdmimg.com/201511/26/1ac79ebe.png' },
     { keywords: ['以纯'], groupName: '以纯', avatarUrl: 'https://qny.smzdm.com/202207/22/62da4de17307c790.jpg' },
+    { keywords: ['荷美尔', 'hormel'], groupName: '荷美尔', avatarUrl: 'https://y.zdmimg.com/202511/28/69298c574a54d4411.png_a640.jpg' },
     
     // ========== 美妆个护 ==========
     { keywords: ['Whoo', '后拱辰'], groupName: '后拱辰', avatarUrl: 'https://y.zdmimg.com/202512/02/692e0cb3031981979.png' },
